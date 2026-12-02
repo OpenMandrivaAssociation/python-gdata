@@ -1,10 +1,10 @@
 Name:           python-gdata
 Version:        2.0.18
-Release:        2
+Release:        3
 Summary:        A Python module for accessing online Google services
 Group:          Development/Python
 License:        ASL 2.0
-URL:            https://code.google.com/p/gdata-python-client/
+URL:            https://cran.r-project.org/web/packages/gdata/index.html
 Source0:        http://gdata-python-client.googlecode.com/files/gdata-%{version}.tar.gz
 Source1:	python-gdata.rpmlintrc
 BuildArch:      noarch
